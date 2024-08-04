@@ -5,7 +5,7 @@
     This is the second prerelease version of Stardew Save Editor! This version adds the ability to modify world data, such as season/year.
     <h3>Added features:</h3>
     <ul>
-        <li>
+        <li></li>
     </ul>
     <h3>Other changes:</h3>
     <ul>
@@ -56,4 +56,4 @@
     </ul>
 </p>
 <br>
-<a href="home.html">Go back</a>
+<a href="Home">Go back</a>
