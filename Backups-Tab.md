@@ -5,4 +5,4 @@
     The backups manager allows for deleting all backups, deleting all backups of a specific farm, and deleting selected backups, which are selected in the list boxes on the page.<br>
 </p>
 
-<a href="../home.html">Go back</a>
+<a href="Home">Go back</a>
