@@ -9,5 +9,5 @@
 <a href="Backups Tab">Backups Manager Tab</a><br>
 <br>
 <a href="FAQs">FAQs</a><br>
-<a href="Version-History">Version History</a><br>
+<a href="Version History">Version History</a><br>
 <a href="About">About the Editor</a>
