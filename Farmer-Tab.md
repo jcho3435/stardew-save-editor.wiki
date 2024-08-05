@@ -54,6 +54,3 @@
 </table>
 <br>
 <a href="Home">Go back</a>
-<br>
-<br>
-<a href="Farmer Tab/_edit">here</a>
