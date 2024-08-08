@@ -48,6 +48,24 @@
                 </ul>
             </td>
         </tr>
+        <tr>
+            <td><b>Daily Luck</b></td>
+            <td>Floating point (decimal numeric)</td>
+            <td>A decimal number between -0.1 and 0.125 inclusive.</td>
+            <td class="other-notes">
+                <ul>
+                    <li>Daily luck can only naturally be a value between -0.1 and 0.125. For more information on daily luck, check the <a href="https://stardewvalleywiki.com/Luck#Daily_Luck">Stardew Valley wiki</a>.</li>
+                    <li>Setting daily luck to a value less than -0.1 or greater than 0.125 is possible, but it comes at the risk of crashing, so it is not recommended. Specific values and scenarios that have been tested:<br>
+                        <ul>
+                            <li>-1.0 luck: No crash when fishing, grabbing artifact spots, or entering Skull Cavern.</li>
+                            <li>1.0 luck: No crash when foraging or grabbing crops. Crash upon entering Skull Cavern.</li>
+                            <li>0.74 luck: Crash upon entering Skull Cavern.</li>
+                            <li>0.2 luck: No crash when fishing, grabbing artifact spots, or entering Skull Cavern</li>
+                        </ul>
+                    </li>
+                </ul>
+            </td>
+        </tr>
     </tbody>
 </table>
 <br>
